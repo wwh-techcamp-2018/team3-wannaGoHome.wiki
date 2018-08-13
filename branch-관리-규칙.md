@@ -1,0 +1,5 @@
+- master branch와 develop branch로 관리
+- develop branch로부터 기능 별로 feature/기능이름 branch를 따서 사용
+- develop branch는 팀원 4인의 승인을 받아야 merge
+- master branch는 포비+크롱의 승인을 받아야 merge
+- 매주 금요일에 master branch로 pr을 날린다 
