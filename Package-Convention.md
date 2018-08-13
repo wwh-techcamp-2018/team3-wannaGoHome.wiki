@@ -2,9 +2,11 @@
 - domain/service/repository/exception/util 로 폴더 만들어서 모아두기
 
 ### Javascript
+```
 - main directory --- /class/
                    ㄴ/pageName/ (페이지별로 디렉터리 생성)
                    ㄴ/common/ (여러 페이지에서 쓰일 법한 스크립트 파일)
+```
 
 ### CSS
 - font랑 image분리 다른 디렉터리로
