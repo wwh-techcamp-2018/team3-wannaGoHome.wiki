@@ -11,21 +11,21 @@
 ### Javascript
 0. https://github.com/airbnb/javascript/tree/master/css-in-javascript 참고
 1. Camel case로 작성
-2. Page 별로 따로 최소 하나로 (main.js, 페이지 별로만 쓰는 로직 들어가있는 파일로 분기)
-3. 재활용하는 코드나, 로직이 복잡한 코드는 클라스로 (추후 논의)
+2. Page 별로 최소 하나이상의 파일 만들기 (main.js, 페이지 별로만 쓰는 로직 들어가있는 파일로 분기)
+3. 재활용하는 코드나 로직이 복잡한 코드는 클라스로 분리 (추후 논의)
 
 ### HTML & CSS
-1. css selector 이름지을 땐 공통부분-세부부분으로 작성 ex) 
+1. css selector 이름지을 땐 공통부분-세부부분으로 작성 
 ```css
 .board-container .board-title-holder .board-title-text
 ```
 2. id 사용은 자제 (자손으로 찾기)
 3. css 파일 관리할 때 공통으로 쓰는거랑 페이지나 기능별로 쓰는거 구분
-4. css selector 순서 최대한 상세하게 ex) 
+4. css selector 순서 최대한 상세하게 작성, 같은 부분의 csss는 모아서 작성
 ```css
 .board-container {}
 .board-title-holder {}
 div.board-title-text {}
 ```
-5. html에 스타일 넣기 금지 html에 스크립트 문법 넣는거 금지 (단, 템플릿 파일 로딩 제외)
+5. html에 스타일 넣기 금지, html에 스크립트 문법 넣는거 금지 (단, 템플릿 파일 로딩 제외)
 6. 페이지별 공통 파일은 페이지명 따라가기. ex) login.html > login.js, login.css
