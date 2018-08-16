@@ -4,20 +4,25 @@ font-awesome 은 웹 폰트 아이콘이라고 보면 된다.
 ![](https://i.stack.imgur.com/98yvZ.png)
 
 1. font-awesome을 쓸 때는, 
+
 ```html
 <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" >
-```html
+```
+
 을 header에 선언해준다.
 
 2. 사용방법은,
+
 ```html
 <i class="fa fa-plus"></i> 
-```html
+```
+
 로 쓰는데 fa fa-plus의 예약어들은 아래의 사이트에서 확인할 수 있다.
 
 https://fontawesome.bootstrapcheatsheets.com/ 에서 원하는 아이콘을 찾아, copy 한 후 html에 붙여넣으면 끝!
 
 3. 사용 예시
+
 ```html
 <div class="board-title">
     <i class="fa fa-user-o"></i> JunsuLime
@@ -25,7 +30,7 @@ https://fontawesome.bootstrapcheatsheets.com/ 에서 원하는 아이콘을 찾�
           <div class="board-setting-button"><i class="fa fa-user-o"></i> Members</div>
           <div class="board-setting-button"><i class="fa fa-cog"></i> Settings</div>
     </div>
-```html
+```
 
 4. font awesome의 장점
 Font Awesome 아이콘은 모두 벡터 방식으로 만들어지기 때문에 확대를 해도 아이콘의 모서리 부분이 깨지는 현상이 발생안함
