@@ -99,3 +99,4 @@ CONTROLLER, EXCEPTION이라는 두개의 Appender를 만들어 주었다. 이제
     </logger>
 ```
 이렇게 설정하면 패키지 별로 로그 파일을 관리할 수 있다.
+로깅 전체적인 내용 정리 : https://blog.naver.com/songintae92/221341488470
