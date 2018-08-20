@@ -7,4 +7,4 @@ mouseout 이벤트는 모든것이 mouseover 이벤트와 반대로 작동한다
 # Mouseenter & Mouseleave
 mouseenter와 mouseover의 차이가 무엇인지 의아할 수도 있다. 결정적인 차이는 mouseover은 한 element에 대해서만 동작하지만 mouseenter은 child node 들을 포함한 node에 대해서 동작한다. 예를들어서 div.inner을 감싸고 있는 div.outer이 있다고 치면, mouseenter과 mouseover 모두 밖에서 div.outer로 마우스가 올라갔을때 동작하지만, 마우스가 div.inner위로 올라가면 mouseout 이벤트가 발생한다. 반면에 mouseleave는 div.outer을 완전히 마우스가 나갔을때만 동작한다. 경우에 따라서 맞춰서 써야하는 이벤트 종류들이다.
 
-[https://javascript.info/mousemove-mouseover-mouseout-mouseenter-mouseleave](https://javascript.info/mousemove-mouseover-mouseout-mouseenter-mouseleave)
+[참고자료: 마우스 이벤트 상세 정보](https://javascript.info/mousemove-mouseover-mouseout-mouseenter-mouseleave)
