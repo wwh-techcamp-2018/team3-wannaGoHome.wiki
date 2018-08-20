@@ -38,4 +38,5 @@ div.board-title-text {}
 기능추가: BoardSummary 기능 구현 완료
 버그수정: 로그인 interceptor 잘못된 redirect 버그 수정
 기능변경: task 움직이는 방법 기능 변경
+리뷰반영: 요청사항 반영해서 수정완료
 ```
