@@ -29,3 +29,13 @@ div.board-title-text {}
 ```
 5. html에 스타일 넣기 금지, html에 스크립트 문법 넣는거 금지 (단, 템플릿 파일 로딩 제외)
 6. 페이지별 공통 파일은 페이지명 따라가기. ex) login.html > login.js, login.css
+
+### Git Commit
+
+커밋 로그 예시
+```
+환경설정: .travis.yml 파일 수정
+기능추가: BoardSummary 기능 구현 완료
+버그수정: 로그인 interceptor 잘못된 redirect 버그 수정
+기능변경: task 움직이는 방법 기능 변경
+```
