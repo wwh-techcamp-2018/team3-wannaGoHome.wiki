@@ -1,4 +1,4 @@
-# Stomp Messaging을 활용하 Websocket을 위한 구성요소
+# Stomp Messaging을 활용한 Websocket을 위한 구성요소
 * WebSocketConfig
 * WebSocket Messaging Controller
 * HttpHandshakeInterceptor
