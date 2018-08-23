@@ -9,7 +9,8 @@
 
 <a name="login-page"><h1>Login Page</h1></a> 
 
-[화면 이미지](이미지 주소)
+<img width="494" alt="2018-08-24 3 13 28" src="https://user-images.githubusercontent.com/17852124/44543930-e9b2e000-a74b-11e8-8433-6b8a3ef2a549.png">
+
 
 로그인 할 수 있는 ID
 1. example1@woowahan.com
@@ -31,7 +32,7 @@
 
 ## 공통 상단바
 
-[화면 이미지](이미지 주소)
+<img width="842" alt="2018-08-24 3 18 03" src="https://user-images.githubusercontent.com/17852124/44544138-6645be80-a74c-11e8-928c-7eb370ad05e1.png">
 
 1. Board 전체 보기
 
