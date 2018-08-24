@@ -103,3 +103,5 @@ Due date가 존재하는 카드에 대해서 달력에 카드의 start date-due 
 
 ## 채팅
 ![](https://user-images.githubusercontent.com/19780879/44565642-26122a80-a7a4-11e8-9782-9f6315fb7825.png)
+
+보드 내에 채팅 단톡방 기능이다. 텍스트를 치고 Shift + Enter를 하면 엔터 입력도 되고 엔트 누르면 메시지 전달이 된다.
