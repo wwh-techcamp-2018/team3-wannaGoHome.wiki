@@ -43,7 +43,7 @@ Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 �
 자신이 속한 팀을 확인할 수 있으며 새로 팀을 만들 수 있다. 생성한 팀은 즉각적으로 side bar와 board summary에 반영된다.
 
 ## Board Summary
-
+<img width = "300" src="https://user-images.githubusercontent.com/19792798/44566268-8c4c7c80-a7a7-11e8-9d74-500c8e4b75aa.png">
 ## 공통 상단바
 
 <img width="842" alt="2018-08-24 3 18 03" src="https://user-images.githubusercontent.com/17852124/44544138-6645be80-a74c-11e8-928c-7eb370ad05e1.png">
