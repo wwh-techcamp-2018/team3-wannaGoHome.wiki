@@ -38,7 +38,7 @@ Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 �
 로그인 후 메인 페이지에서 팀을 만들고, 팀 내에서 보드를 생성할 수 있다. 이미 존재하는 팀에서 보드를 생성할 수도 있으며 새로 팀을 생성한 후 보드를 생성할 수도 있다. 
 
 ## Side Bar
-![](https://user-images.githubusercontent.com/19780879/44565507-63c28380-a7a3-11e8-8c0b-f2914af8b201.png)
+<img width="300" alt="2018-08-24 3 18 03" src="https://user-images.githubusercontent.com/19780879/44565507-63c28380-a7a3-11e8-8c0b-f2914af8b201.png">
 
 자신이 속한 팀을 확인할 수 있으며 새로 팀을 만들 수 있다. 생성한 팀은 즉각적으로 side bar와 board summary에 반영된다.
 
