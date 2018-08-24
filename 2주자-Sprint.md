@@ -78,7 +78,13 @@ Board, Task, Card 의 생성에 대한 알림을 준다. 더보기 버튼을 누
 # Board Page
 ![](https://user-images.githubusercontent.com/19780879/44565553-aedc9680-a7a3-11e8-9a68-119eabe9fca7.png)
 
-보드 페이지에서는 1. 유저간 채팅을 할 수 있고, 2. Task를 생성할 수 있고, 3. Task 내에 Card를 생성할 수 있다.
+보드 페이지에서는 
+
+1. 유저간 채팅을 할 수 있고
+
+2. Task를 생성할 수 있고
+
+3. Task 내에 Card를 생성할 수 있다.
 
 보드 페이지는 웹 소켓으로 구현되어 같은 페이지에 있는 모든 유저에게 실시간으로 변경사항이 반영된다. 
 
