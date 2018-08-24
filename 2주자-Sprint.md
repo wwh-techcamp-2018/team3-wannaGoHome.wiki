@@ -33,13 +33,12 @@ Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 �
 하지만 현재 팀원 초대 기능이 없기 때문에 사용자간 상호 작용 확인을 위해서는 로그인 할 수 있는 아이디로 들어가는 것을 권장함.
 
 # Main Page
-
+![](https://user-images.githubusercontent.com/19780879/44565447-24943280-a7a3-11e8-9922-89a5b072708e.png)
 로그인 후 메인 페이지에서 팀을 만들고, 팀 내에서 보드를 생성할 수 있다. 이미 존재하는 팀에서 보드를 생성할 수도 있으며 새로 팀을 생성한 후 보드를 생성할 수도 있다. 
 
 ## Side Bar
-
+![](https://user-images.githubusercontent.com/19780879/44565507-63c28380-a7a3-11e8-8c0b-f2914af8b201.png)
 자신이 속한 팀을 확인할 수 있으며 새로 팀을 만들 수 있다. 생성한 팀은 즉각적으로 side bar와 board summary에 반영된다.
-
 
 ## Board Summary
 
@@ -65,7 +64,7 @@ Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 �
         
 
 # Board Page
-
+![](https://user-images.githubusercontent.com/19780879/44565553-aedc9680-a7a3-11e8-9a68-119eabe9fca7.png)
 보드 페이지에서는 1. 유저간 채팅을 할 수 있고, 2. Task를 생성할 수 있고, 3. Task 내에 Card를 생성할 수 있다.
 
 보드 페이지는 웹 소켓으로 구현되어 같은 페이지에 있는 모든 유저에게 실시간으로 변경사항이 반영된다. 
@@ -77,9 +76,10 @@ Task와 Card는 drag & drop으로 자유롭게 이동할 수 있다.
 다만 아직 삭제 기능이 구현되지 않았기 때문에, 생성 및 이동은 가능하나 삭제는 불가하다.
 
 ## 달력
-
+![](https://user-images.githubusercontent.com/19780879/44565638-1e528600-a7a4-11e8-9097-46268a11efe5.png)
 Due date가 존재하는 카드에 대해서 달력에 카드의 start date-due date를 표시해준다. 
 
 다만 아직 card에 due date를 지정하는 기능이 구현되지 않았기 때문에 현재는 카드가 나타나지 않는다. 
 
 ## 채팅
+![](https://user-images.githubusercontent.com/19780879/44565642-26122a80-a7a4-11e8-9782-9f6315fb7825.png)
