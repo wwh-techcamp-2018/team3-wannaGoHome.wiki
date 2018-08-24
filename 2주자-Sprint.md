@@ -1,10 +1,16 @@
 ## Index
 
+### <a href="#intro">0. 서비스 설명 및 시나리오 
+
 ### <a href="#login-page">1. Login Page</a>
 
 ### <a href="#main-page">2. Main Page</a>
 
 ### <a href="#board-page">3. Board Page</a>
+
+
+<a name="intro"><h1>서비스 설명 및 시나리오</h1></a> 
+Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 내에서 일정을 관리하고 협업할 수 있는 툴이다. 
 
 
 <a name="login-page"><h1>Login Page</h1></a> 
@@ -28,7 +34,7 @@
 
 # Main Page
 
-로그인 후 메인 페이지에서 팀을 만들고, 팀 내에서 보드를 생성할 수 있다.
+로그인 후 메인 페이지에서 팀을 만들고, 팀 내에서 보드를 생성할 수 있다. 이미 존재하는 팀에서 보드를 생성할 수도 있으며 새로 팀을 생성한 후 보드를 생성할 수도 있다. 
 
 ## Side Bar
 
@@ -66,7 +72,14 @@
 
 ## Task 와 Card
 
+Task와 Card는 drag & drop으로 자유롭게 이동할 수 있다. 
+
+다만 아직 삭제 기능이 구현되지 않았기 때문에, 생성 및 이동은 가능하나 삭제는 불가하다.
 
 ## 달력
+
+Due date가 존재하는 카드에 대해서 달력에 카드의 start date-due date를 표시해준다. 
+
+다만 아직 card에 due date를 지정하는 기능이 구현되지 않았기 때문에 현재는 카드가 나타나지 않는다. 
 
 ## 채팅
