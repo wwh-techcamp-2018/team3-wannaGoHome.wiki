@@ -12,7 +12,7 @@
 <img width="494" alt="2018-08-24 3 13 28" src="https://user-images.githubusercontent.com/17852124/44543930-e9b2e000-a74b-11e8-8433-6b8a3ef2a549.png">
 
 
-로그인 할 수 있는 ID (password 공통 : password1
+로그인 할 수 있는 ID (password 공통 : password1)
 1. example1@woowahan.com
 2. example2@woowahan.com
 3. example3@woowahan.com
