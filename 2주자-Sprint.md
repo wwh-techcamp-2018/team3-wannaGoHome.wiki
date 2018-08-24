@@ -45,7 +45,7 @@ Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 �
 ## Board Summary
 ![](https://user-images.githubusercontent.com/19792798/44566268-8c4c7c80-a7a7-11e8-9d74-500c8e4b75aa.png)
 
-자신이 속한 팀의 보드 내용을 보여준다. 또한 Create new buttons을 클릭해여 새로운 보드를 만들 수 있다.
+자신이 속한 팀의 보드 내용을 보여준다. 또한 Create new board 버튼을 클릭하여 새로운 보드를 만들 수 있다.
 
 ![](https://user-images.githubusercontent.com/19792798/44566366-20b6df00-a7a8-11e8-948e-a4debfd1eb47.png)
 보드를 생성하는 화면에서는 보드명(최대 20글자), 보드 바탕색, 팀을 골라서 보드를 생성할 수 있다.
