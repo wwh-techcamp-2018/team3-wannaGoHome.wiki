@@ -68,7 +68,12 @@ Trello와 같은 일정 관리 서비스로, 같은 팀의 사람들이 보드 �
     - 로그아웃
 
         버튼을 누르면 로그아웃이 된다.
-        
+
+## 알람
+<img width="300" src="https://user-images.githubusercontent.com/17852124/44567829-2532c600-a7af-11e8-86f0-adedbd42aed9.png">
+
+Board, Task, Card 의 생성에 대한 알림을 준다. 더보기 버튼을 누르면 이전 알림에 대한 내용을 추가적으로 볼 수 있다.
+
 
 # Board Page
 ![](https://user-images.githubusercontent.com/19780879/44565553-aedc9680-a7a3-11e8-9a68-119eabe9fca7.png)
