@@ -58,3 +58,5 @@ public void doSomething() {
 }
 ```
 이렇게 하면 실제로 이벤트가 발생하여 이메일이 발송 된다.
+
+출처 : https://blog.naver.com/songintae92
